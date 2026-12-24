@@ -1,0 +1,134 @@
+[
+  {
+    "id": "S5yg44U8cZzk",
+    "label": "Identitas (NIM/Nama)"
+  },
+  {
+    "id": "AUTOGRADESEED07",
+    "label": "Cell seed (NIM)"
+  },
+  {
+    "id": "MTqc8d0w_J2n",
+    "label": "Import libraries"
+  },
+  {
+    "id": "HkAsz5K2ktMh",
+    "label": "GPU/CPU device setup"
+  },
+  {
+    "id": "0Vw2ok16YXwe",
+    "label": "Download corpus Indonesia-Inggris"
+  },
+  {
+    "id": "Gx-AjkbP_SjR",
+    "label": "Vocabulary class"
+  },
+  {
+    "id": "rPLGzWXw_jW5",
+    "label": "Build vocab EN/ID"
+  },
+  {
+    "id": "g4NIIzsD_0Gp",
+    "label": "TranslationDataset class"
+  },
+  {
+    "id": "CE_WvNsfYXwf",
+    "label": "Instantiate dataset + dataloader"
+  },
+  {
+    "id": "2lu6ZdcLBVnE",
+    "label": "RNNAttention (Bahdanau)"
+  },
+  {
+    "id": "dx2eEtUcDkRD",
+    "label": "RNNAttentionSeq2Seq"
+  },
+  {
+    "id": "506jXVt1YXwg",
+    "label": "Validasi RNNAttention"
+  },
+  {
+    "id": "I6ifHNE7GhEW",
+    "label": "PositionalEncoding"
+  },
+  {
+    "id": "WP5bmZUBYXwh",
+    "label": "Validasi PositionalEncoding"
+  },
+  {
+    "id": "v6V_KnqlG50L",
+    "label": "MultiHeadAttention"
+  },
+  {
+    "id": "nWsiPMvfYXwh",
+    "label": "Validasi MultiHeadAttention"
+  },
+  {
+    "id": "AUTOGRADECHECK07",
+    "label": "Sanity check MultiHeadAttention (NUM_HEADS_OWN personalisasi NIM)"
+  },
+  {
+    "id": "V7gd9d5QI5hG",
+    "label": "TransformerEncoderLayer"
+  },
+  {
+    "id": "rykHYeL2I71p",
+    "label": "TransformerDecoderLayer"
+  },
+  {
+    "id": "okgRyuOcIBgi",
+    "label": "FullTransformer"
+  },
+  {
+    "id": "FZPBtf3TYXwi",
+    "label": "Validasi FullTransformer"
+  },
+  {
+    "id": "YrX0D5ogagcO",
+    "label": "Hyperparameter + instantiate rnn_model/transformer_model"
+  },
+  {
+    "id": "91-Bzjewxl-U",
+    "label": "train_rnn()"
+  },
+  {
+    "id": "hJ0lZ8EhYXwj",
+    "label": "train_tx()"
+  },
+  {
+    "id": "XR2eaaBd0TDO",
+    "label": "translate_rnn()"
+  },
+  {
+    "id": "0HIDAknd2q5U",
+    "label": "translate_transformer()"
+  },
+  {
+    "id": "3Tt9Ux_5YXwk",
+    "label": "Multi-sample inference (sanity, bobot belum dilatih)"
+  },
+  {
+    "id": "4xwFnG1t3nYj",
+    "label": "plot_attention_map()"
+  },
+  {
+    "id": "__2khdew4TsO",
+    "label": "RNN attention heatmap (sanity)"
+  },
+  {
+    "id": "LZbPa8h2YXwk",
+    "label": "Transformer attention heatmap (sanity)"
+  },
+  {
+    "id": "ZKyx_WUm4nCF",
+    "label": "calculate_bleu_score()"
+  },
+  {
+    "id": "aRat923VYXwk",
+    "label": "BLEU evaluation (sanity, bobot belum dilatih)"
+  },
+  {
+    "id": "sd2BkzhhYXwl",
+    "label": "Long sentence stress test (sanity)"
+  }
+]

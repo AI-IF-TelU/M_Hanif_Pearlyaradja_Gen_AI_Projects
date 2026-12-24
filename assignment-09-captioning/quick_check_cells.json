@@ -1,0 +1,166 @@
+[
+  {
+    "id": "S5yg44U8cZzk",
+    "label": "Identitas (NIM/Nama)"
+  },
+  {
+    "id": "AUTOGRADESEED09",
+    "label": "Cell seed (NIM)"
+  },
+  {
+    "id": "NwllIiGfIbHd",
+    "label": "Import libraries"
+  },
+  {
+    "id": "R9WYGDbPIerE",
+    "label": "Matplotlib inline"
+  },
+  {
+    "id": "2-Q6SxGpPLMQ",
+    "label": "GPU/CPU device setup"
+  },
+  {
+    "id": "Yq--JCheMuC6",
+    "label": "Download dataset COCO captioning (gdown)"
+  },
+  {
+    "id": "osfEHbiIM22A",
+    "label": "Unzip dataset COCO captioning"
+  },
+  {
+    "id": "GviIYbaUIi96",
+    "label": "image_from_url()"
+  },
+  {
+    "id": "Md-QHbXSN2Y7",
+    "label": "decode_captions()"
+  },
+  {
+    "id": "6w1r5CmaN4Mb",
+    "label": "load_coco_data()"
+  },
+  {
+    "id": "ttpUBFhSOFgB",
+    "label": "sample_coco_minibatch()"
+  },
+  {
+    "id": "D4Te6l5tWM23",
+    "label": "plot_loss()"
+  },
+  {
+    "id": "d3ZuY7e4Rshr",
+    "label": "loss_per_epoch()"
+  },
+  {
+    "id": "RNkU7JZ7UozY",
+    "label": "plot_comparison()"
+  },
+  {
+    "id": "Q-j0tnSiN7i-",
+    "label": "Load dataset penuh (PCA features)"
+  },
+  {
+    "id": "mJi4QzPtN8yW",
+    "label": "Preview contoh caption"
+  },
+  {
+    "id": "_4p2IuToB1TB",
+    "label": "word_to_idx / input_dim"
+  },
+  {
+    "id": "Ilcx3C8NOIVv",
+    "label": "Sample minibatch (sanity)"
+  },
+  {
+    "id": "sec4_subsets",
+    "label": "Subset small_data/bigger_data"
+  },
+  {
+    "id": "tek-88PXPbcr",
+    "label": "train_model()"
+  },
+  {
+    "id": "ngtIGK_sb7RZ",
+    "label": "evaluate_models()"
+  },
+  {
+    "id": "agiO5YsFOLJW",
+    "label": "CaptioningRNN"
+  },
+  {
+    "id": "Xqez6nuBmmg5",
+    "label": "Sanity check CaptioningRNN"
+  },
+  {
+    "id": "AUTOGRADECHECK09",
+    "label": "Sanity check CaptioningRNN (HIDDEN_DIM_OWN personalisasi NIM)"
+  },
+  {
+    "id": "qVqfKcgvOoRa",
+    "label": "Instantiate small_rnn"
+  },
+  {
+    "id": "J3-TjNNZTfmW",
+    "label": "Optimizer+scheduler small_rnn"
+  },
+  {
+    "id": "fVM5WkmVQP4_",
+    "label": "Instantiate bigger_rnn"
+  },
+  {
+    "id": "L3PmlpBPLG5I",
+    "label": "Optimizer+scheduler bigger_rnn"
+  },
+  {
+    "id": "z5WPjcyXbp36",
+    "label": "CaptioningLSTM"
+  },
+  {
+    "id": "Il7yGJLLmdor",
+    "label": "Sanity check CaptioningLSTM"
+  },
+  {
+    "id": "XNsuGNj7b8ni",
+    "label": "Instantiate small_lstm"
+  },
+  {
+    "id": "wicW6yKGL4pH",
+    "label": "Optimizer+scheduler small_lstm"
+  },
+  {
+    "id": "gcnss_S4cgYx",
+    "label": "Instantiate bigger_lstm"
+  },
+  {
+    "id": "LHzl35hRMB70",
+    "label": "Optimizer+scheduler bigger_lstm"
+  },
+  {
+    "id": "zIS--8BKY3xC",
+    "label": "PositionalEncoding"
+  },
+  {
+    "id": "tIcgm2Xlc8MU",
+    "label": "CaptioningTransformer"
+  },
+  {
+    "id": "R59QZ3vfmuNy",
+    "label": "Sanity check CaptioningTransformer"
+  },
+  {
+    "id": "O3Fk4E0LmLgw",
+    "label": "Instantiate small_trf"
+  },
+  {
+    "id": "6_hwrhhLVRgQ",
+    "label": "Optimizer+scheduler small_trf"
+  },
+  {
+    "id": "ns_t56A3XHgC",
+    "label": "Instantiate bigger_trf"
+  },
+  {
+    "id": "5EihhXCMXUNg",
+    "label": "Optimizer+scheduler bigger_trf"
+  }
+]

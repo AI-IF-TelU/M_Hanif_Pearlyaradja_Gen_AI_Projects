@@ -1,0 +1,122 @@
+[
+  {
+    "id": "m18ZgJySjxjN",
+    "label": "Install libraries"
+  },
+  {
+    "id": "8f-arfmdeVK6",
+    "label": "Import + device/dtype setup"
+  },
+  {
+    "id": "S5yg44U8cZzk",
+    "label": "Identitas (NIM/Nama)"
+  },
+  {
+    "id": "AUTOGRADESEED08",
+    "label": "Cell seed (NIM)"
+  },
+  {
+    "id": "lBnokmdRlgv7",
+    "label": "HuggingFace login (opsional)"
+  },
+  {
+    "id": "MK5QHY54k0UF",
+    "label": "Load GPT-2 tokenizer+model"
+  },
+  {
+    "id": "FYjNLKmaeVK9",
+    "label": "generate_text()"
+  },
+  {
+    "id": "AUTOGRADECHECK08",
+    "label": "Sanity check generate_text() (TOP_K_OWN personalisasi NIM)"
+  },
+  {
+    "id": "XUEXP486eVK9",
+    "label": "Greedy vs sampling decoding demo"
+  },
+  {
+    "id": "Nmc8ZaNIl60v",
+    "label": "Load Qwen2.5-1.5B-Instruct tokenizer+model"
+  },
+  {
+    "id": "OHiCFiNKeVK-",
+    "label": "PyTorchChatbot class"
+  },
+  {
+    "id": "0SR5PR_EeVK_",
+    "label": "Multi-turn chat demo"
+  },
+  {
+    "id": "1NOeeLL-mWdP",
+    "label": "classify_sentiment() (few-shot ICL)"
+  },
+  {
+    "id": "dcwih7CpeVLB",
+    "label": "Test classify_sentiment()"
+  },
+  {
+    "id": "Diun0uDieVLB",
+    "label": "extract_course_info() (structured JSON extraction)"
+  },
+  {
+    "id": "C5NwCJiZeVLB",
+    "label": "Test extract_course_info() (prompt 1)"
+  },
+  {
+    "id": "pAjCVCGOEHVk",
+    "label": "Test extract_course_info() (prompt 2)"
+  },
+  {
+    "id": "kkfXGXuxeVLC",
+    "label": "get_top_next_tokens() (raw logits/softmax)"
+  },
+  {
+    "id": "N1aukFU9eVLC",
+    "label": "Test get_top_next_tokens()"
+  },
+  {
+    "id": "mdhCwT7Enzo1",
+    "label": "Upgrade torchao (dependency peft)"
+  },
+  {
+    "id": "9aH5KAhToKsk",
+    "label": "faq_corpus + base_gpt2_for_lora"
+  },
+  {
+    "id": "Dho5qdhZGw-2",
+    "label": "LoraConfig"
+  },
+  {
+    "id": "VCPdnGXboMi8",
+    "label": "Wrap model with get_peft_model()"
+  },
+  {
+    "id": "WQ-VlqBJgIHA",
+    "label": "LoRA fine-tuning loop (25 epoch)"
+  },
+  {
+    "id": "6mWJ_z3egIHA",
+    "label": "Base vs LoRA fine-tuned comparison"
+  },
+  {
+    "id": "9z_5QkicqasR",
+    "label": "Load sentence-transformers embedder + knowledge_base"
+  },
+  {
+    "id": "Yq5rgQnlqbIg",
+    "label": "retrieve_top_k() (cosine similarity)"
+  },
+  {
+    "id": "iN4LNwkyqze3",
+    "label": "rag_answer() (RAG from scratch)"
+  },
+  {
+    "id": "vXzeqgZ0fF0W",
+    "label": "Test RAG (in-scope question)"
+  },
+  {
+    "id": "xe8_ffusfF0W",
+    "label": "Test RAG (out-of-scope question)"
+  }
+]
